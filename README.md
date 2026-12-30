@@ -9,8 +9,8 @@ A pixel-art Pokémon battle game built in **Scratch**, featuring **Solo** and **
 ## Features
 
 - **Solo & Duo Modes:** Play alone against an opponent or battle head-to-head with a second player.
-- **Custom Pixel-Art Visuals:** Hand-crafted pixel-art forest backdrop, terrain patches, and battle sprites (including Mega Gengar and Venusaur).
-- **Interactive Move Panel:** Choose from 3 distinct attack/move icons in the wooden bottom-right action bar.
+- **Custom Pixel-Art Visuals:** Pixel-art forest backdrop, terrain patches, and battle sprites.
+- **Interactive Move Panel:** Choose from 3 distinct attack/move icons in the action bar.
 - **Built-in Controls & Audio:** Quick-access **Home** and **Music toggle** buttons located in the top-right corner of the screen.
 
 ## Roadmap / In Progress
