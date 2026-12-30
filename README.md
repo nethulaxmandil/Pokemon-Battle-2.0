@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-red?style=for-the-badge)
 
-A pixel-art Pokémon battle game built in **Scratch**, featuring **Solo** and **Duo** battle modes in a custom forest arena.
+A pixel-art Pokémon battle game built in **Scratch**, featuring **Solo** and **Duo** battle modes.
 
 ![POKEMON BATTLE 2.0 Gameplay Screenshot](preview/preview_v1.png)
 
